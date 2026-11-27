@@ -3,9 +3,9 @@
     "product_url": "https://902164889637.gumroad.com/l/hivepress-host-dashboard",
     "docs_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#readme",
     "support_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#getting-help",
-    "version": "2.7.0",
+    "version": "2.7.1",
     "released": "2026-11-27",
     "requires": "6.0",
     "requires_php": "7.4",
-    "changelog": "* Updates are now delivered through your Gumroad library. When a new version is out, the Plugins screen shows it with a link to download it from Gumroad, and Settings → Host Dashboard shows what's new. Updates stay free for life.\n* New \"Updates & support\" box in Settings → Host Dashboard with links to your Gumroad library, the documentation and support.\n* \"Documentation\", \"Support\" and \"Check for updates\" links under the plugin on the Plugins screen."
+    "changelog": "* Readme: up-to-date feature list (Dashboard page, booking details drawer, guest home), how to update, where the documentation is, and the complete list of developer hooks."
 }
