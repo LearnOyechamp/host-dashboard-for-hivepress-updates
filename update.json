@@ -1,11 +1,11 @@
 {
+    "download_url": "https://app.gumroad.com/library",
+    "product_url": "https://902164889637.gumroad.com/l/hivepress-host-dashboard",
+    "docs_url": "",
+    "support_url": "",
     "version": "2.7.0",
     "released": "2026-11-27",
     "requires": "6.0",
     "requires_php": "7.4",
-    "changelog": "* Updates are now delivered through your Gumroad library.",
-    "download_url": "https://app.gumroad.com/library",
-    "product_url": "https://902164889637.gumroad.com/l/hivepress-host-dashboard",
-    "docs_url": "",
-    "support_url": ""
+    "changelog": "* Updates are now delivered through your Gumroad library. When a new version is out, the Plugins screen shows it with a link to download it from Gumroad, and Settings → Host Dashboard shows what's new. Updates stay free for life.\n* New \"Updates & support\" box in Settings → Host Dashboard with links to your Gumroad library, the documentation and support.\n* \"Documentation\", \"Support\" and \"Check for updates\" links under the plugin on the Plugins screen."
 }
