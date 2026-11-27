@@ -1,8 +1,8 @@
 {
     "download_url": "https://app.gumroad.com/library",
     "product_url": "https://902164889637.gumroad.com/l/hivepress-host-dashboard",
-    "docs_url": "",
-    "support_url": "",
+    "docs_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#readme",
+    "support_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#getting-help",
     "version": "2.7.0",
     "released": "2026-11-27",
     "requires": "6.0",
