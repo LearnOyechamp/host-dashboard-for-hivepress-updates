@@ -3,9 +3,9 @@
     "product_url": "https://902164889637.gumroad.com/l/hivepress-host-dashboard",
     "docs_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#readme",
     "support_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#getting-help",
-    "version": "2.8.1",
+    "version": "2.9.0",
     "released": "2026-11-28",
     "requires": "6.0",
     "requires_php": "7.4",
-    "changelog": "* Updating is simpler: upload the new zip and you're done. If a copy of the plugin ever ends up in a second folder (for example from GitHub's \"Download ZIP\"), the plugin now tidies itself up on the next admin page: it keeps the newest copy in the right folder, removes the other and stays active, with your settings untouched. No more technical warnings."
+    "changelog": "* Other plugins can now open their own pages inside the dashboard. \"Events for HivePress\" uses this: My Events and Saved Events open with the sidebar, top bar and card layout, like every other account page.\n* Sidebar: menu items added by other plugins are highlighted when you are on their page, and events and saved items get their own icons.\n* The Dashboard page (for hosts and for guests) has a place for other plugins to add their own sections, such as upcoming and saved events.\n* For developers: `hdh_is_dashboard_page` filter, and `hdh_overview_after` / `hdh_guest_home_after` actions."
 }
