@@ -17,6 +17,7 @@ setting up, updating and fixing common problems.
 - [HivePress](https://wordpress.org/plugins/hivepress/) (free), with any HivePress theme
 - Optional HivePress extensions: **Bookings, Messages, Reviews, Favorites, Memberships**.
   Their sections appear on their own when the extension is active.
+- Optional: **Notifications for HivePress**, for the notifications panel (version 2.8.0 and newer).
 
 ## Install
 
@@ -43,7 +44,7 @@ All of this is in **Settings → Host Dashboard**.
    colours for the sidebar, buttons, accent and welcome banner.
 3. **Sections.** Untick anything you don't want: welcome banner, plan strip,
    number tiles, upcoming bookings, quick actions, bell, redesigned Bookings or
-   Memberships pages, and the booking details drawer.
+   Memberships pages, the booking details drawer and the notifications panel.
 4. **Guests.** Choose what people who only book (not host) see: their guest
    home, recommendations, travel guides from your blog, trip alerts and a
    "Become a host" link.
@@ -76,6 +77,18 @@ to see what a brand-new host sees. It only affects your own account.
   *Recommended* tags and *Upgrade* buttons, and billing history.
 - **Notification bell:** new booking requests, guests arriving in the next two
   days, listings waiting for approval, plans about to end, new reviews and saves.
+- **Notifications panel** (from version 2.8.0, with Notifications for HivePress):
+  **See all** in the bell, any notification in the bell, or **Notifications** in
+  the menu opens a panel from the right instead of a new page.
+  - **The list** shows every notification with its type and time, plus
+    *All / Unread* tabs, **Mark all as read** and **Load more**.
+  - **Click a notification** to see it in full:
+    - **a booking:** the booking itself, with Accept / Decline and messages;
+    - **a message:** the conversation, with a reply box;
+    - **a review or listing:** the listing.
+  - Opening a notification marks it read. You can also **mark it unread** or
+    **delete** it, and **Back** returns to the list.
+  - Guests get the same panel for their own notifications.
 
 ### Guests (people who book)
 
@@ -97,7 +110,7 @@ review". You can see everyone's status in the **Host status** column on
 |---|---|
 | **Wording** | Name for listings (singular/plural), role label, main button text and link, note above plans, text after prices (e.g. "/ night"), daily tips in the welcome banner (one per line) |
 | **Look** | Logo, sidebar, accent, button, banner and background colours |
-| **Sections** | Dashboard page, welcome banner, plan strip, tiles, upcoming bookings, quick actions, "View site" button, main button, bell, Bookings page, booking drawer, Memberships page, dashboard on plan checkout pages |
+| **Sections** | Dashboard page, welcome banner, plan strip, tiles, upcoming bookings, quick actions, "View site" button, main button, bell, Bookings page, booking drawer, notifications drawer, Memberships page, dashboard on plan checkout pages |
 | **Guests** | Guest label, guest home, recommendations, experiences category, travel guides (and their category), trip alerts, "Become a host" link |
 | **Onboarding journey** | Step-by-step guide for new hosts, and whether to ask new users if they want to host or only book |
 | **Notifications** | Address of a notifications add-on, if you use one, so its unread count appears in the bell |
@@ -175,6 +188,25 @@ The message comes from HivePress itself. For example, you can't message
 yourself, and a listing must be published before messages can mention it.
 Read the message in red, and if it isn't clear, [contact us](#getting-help)
 with a screenshot.
+</details>
+
+<details>
+<summary><b>"See all" or Notifications opens a page instead of the panel</b></summary>
+
+- The panel needs version 2.8.0 or newer and the **Notifications for HivePress**
+  plugin. Check your version at the top of **Settings → Host Dashboard**.
+- Make sure **Sections → Notifications drawer** is ticked.
+- Ctrl/Cmd-click always opens the normal page. That's on purpose.
+- Clear your caching plugin and browser cache after updating.
+</details>
+
+<details>
+<summary><b>A notification opens but shows only its text</b></summary>
+
+The panel shows the booking, conversation or listing when the notification
+links to one. Others, like orders or account emails, show their text and an
+**Open** button that goes to the right page. If a booking isn't yours, for
+example after a listing changed owner, only the text is shown.
 </details>
 
 <details>
