@@ -217,6 +217,28 @@ browser cache.
 </details>
 
 <details>
+<summary><b>Uploading the new version adds a second copy instead of replacing it</b></summary>
+
+WordPress recognises a plugin by its folder, which must be called
+`host-dashboard-for-hivepress`. Always upload the zip from your Gumroad library,
+and don't unzip and re-zip it.
+
+From version 2.8.0 the plugin fixes a wrongly named folder by itself during the
+upload, and warns you on the Plugins screen if there are two copies.
+
+If you already have two copies:
+1. **Deactivate** the extra copy on the **Plugins** screen and **Delete** it.
+   On 2.8.0 and newer your settings are kept while one copy stays installed.
+2. If you're on an older version, remove the extra folder with your hosting
+   **File Manager** instead. Deleting it from the Plugins screen would also
+   delete your settings.
+3. If the only copy is in a folder with another name (like
+   `host-dashboard-for-hivepress-main`), rename that folder to
+   `host-dashboard-for-hivepress` in your File Manager, then **Activate** the
+   plugin again. Your settings are kept.
+</details>
+
+<details>
 <summary><b>"Automatic update is unavailable for this plugin"</b></summary>
 
 That's expected. Download the new version from your
