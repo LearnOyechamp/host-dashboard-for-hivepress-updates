@@ -3,9 +3,9 @@
     "product_url": "https://902164889637.gumroad.com/l/hivepress-host-dashboard",
     "docs_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#readme",
     "support_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#getting-help",
-    "version": "2.8.0",
+    "version": "2.8.1",
     "released": "2026-11-28",
     "requires": "6.0",
     "requires_php": "7.4",
-    "changelog": "* New notifications drawer (needs \"Notifications for HivePress\"): \"See all\" in the bell, the items in the bell and the Notifications menu item now open a panel that slides in from the right instead of the notifications page.\n* The list shows every notification with its type, text and time, with All / Unread tabs, \"Mark all as read\" and \"Load more\".\n* Clicking a notification opens it in full, based on what it is about: a booking shows the booking (dates, guest, price, accept / decline, messages) with the notification on top; a message shows the conversation with a reply box; a review or listing shows the listing. Opening it marks it read; you can also mark it unread or delete it. A Back button returns to the list.\n* Any link to a single booking (for example in the add-on's pop-ups) now opens the booking drawer.\n* Can be turned off in Settings → Host Dashboard → Sections → Notifications drawer. Ctrl/Cmd-click still opens the normal page.\n* Fix: uploading a zip whose folder has another name (for example GitHub's \"Download ZIP\", which adds \"-main\") now installs into the right folder, so WordPress offers \"Replace current with uploaded\" instead of adding a second copy.\n* A warning on the Plugins and settings screens when the plugin runs from the wrong folder or a second copy is installed, with how to fix it. If two copies are ever active, the second one stands down instead of crashing the site.\n* Deleting an extra copy from the Plugins screen no longer deletes your settings while another copy is installed."
+    "changelog": "* Updating is simpler: upload the new zip and you're done. If a copy of the plugin ever ends up in a second folder (for example from GitHub's \"Download ZIP\"), the plugin now tidies itself up on the next admin page: it keeps the newest copy in the right folder, removes the other and stays active, with your settings untouched. No more technical warnings."
 }
