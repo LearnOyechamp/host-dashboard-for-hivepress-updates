@@ -3,9 +3,9 @@
     "product_url": "https://902164889637.gumroad.com/l/hivepress-host-dashboard",
     "docs_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#readme",
     "support_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#getting-help",
-    "version": "2.9.0",
-    "released": "2026-11-28",
+    "version": "2.9.1",
+    "released": "2026-11-30",
     "requires": "6.0",
     "requires_php": "7.4",
-    "changelog": "* Other plugins can now open their own pages inside the dashboard. \"Events for HivePress\" uses this: My Events and Saved Events open with the sidebar, top bar and card layout, like every other account page.\n* Sidebar: menu items added by other plugins are highlighted when you are on their page, and events and saved items get their own icons.\n* The Dashboard page (for hosts and for guests) has a place for other plugins to add their own sections, such as upcoming and saved events.\n* For developers: `hdh_is_dashboard_page` filter, and `hdh_overview_after` / `hdh_guest_home_after` actions."
+    "changelog": "* Fix: no more \"Function _load_textdomain_just_in_time was called incorrectly\" notice on WordPress 6.7+. The plugin now loads its translations and reads its settings on the \"init\" hook, as WordPress expects.\n* Fix: on sites in another language, the default wording (such as \"listing\", \"Host\" and the dashboard tips) is now translated instead of staying in English."
 }
