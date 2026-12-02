@@ -3,9 +3,9 @@
     "product_url": "https://902164889637.gumroad.com/l/hivepress-host-dashboard",
     "docs_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#readme",
     "support_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#getting-help",
-    "version": "2.9.1",
-    "released": "2026-11-30",
+    "version": "2.9.2",
+    "released": "2026-12-02",
     "requires": "6.0",
     "requires_php": "7.4",
-    "changelog": "* Fix: no more \"Function _load_textdomain_just_in_time was called incorrectly\" notice on WordPress 6.7+. The plugin now loads its translations and reads its settings on the \"init\" hook, as WordPress expects.\n* Fix: on sites in another language, the default wording (such as \"listing\", \"Host\" and the dashboard tips) is now translated instead of staying in English."
+    "changelog": "* Memberships: plans now show as one clean row of three cards, so they're easy to compare. Any extra plan (for example a \"Lite\" plan) appears as a wide card underneath.\n* Memberships: plan features can be marked as included (☑️ or ✅), limited (⚠️) or not included (❌) at the start of each line in the plan's description. They show as green ticks, amber warnings and grey crosses.\n* Memberships: shorter, clearer buttons (Choose plan, Upgrade, Switch plan) that never get cut off, and no more big gaps between features.\n* Fix: the Orders page (and each order) now opens inside the dashboard, with the sidebar, instead of the shop's account page.\n* Fix: the notifications panel scrolls again when there are more notifications than fit on screen. The booking panel had the same problem and is fixed too."
 }
