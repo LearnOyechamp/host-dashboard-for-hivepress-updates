@@ -3,9 +3,9 @@
     "product_url": "https://902164889637.gumroad.com/l/hivepress-host-dashboard",
     "docs_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#readme",
     "support_url": "https://github.com/LearnOyechamp/host-dashboard-for-hivepress-updates#getting-help",
-    "version": "2.9.2",
+    "version": "2.10.0",
     "released": "2026-12-02",
     "requires": "6.0",
     "requires_php": "7.4",
-    "changelog": "* Memberships: plans now show as one clean row of three cards, so they're easy to compare. Any extra plan (for example a \"Lite\" plan) appears as a wide card underneath.\n* Memberships: plan features can be marked as included (☑️ or ✅), limited (⚠️) or not included (❌) at the start of each line in the plan's description. They show as green ticks, amber warnings and grey crosses.\n* Memberships: shorter, clearer buttons (Choose plan, Upgrade, Switch plan) that never get cut off, and no more big gaps between features.\n* Fix: the Orders page (and each order) now opens inside the dashboard, with the sidebar, instead of the shop's account page.\n* Fix: the notifications panel scrolls again when there are more notifications than fit on screen. The booking panel had the same problem and is fixed too."
+    "changelog": "* New (optional, off by default): Plan-gated contact. Show a listing's contact button, such as WhatsApp, only when the host has an active membership on the plans you choose. Turn it on under Settings → Host Dashboard → Plan-gated contact, then enter the attribute's field name and the plans (by name or ID, one per line). Hosts always see their own value, and hosts on a retired plan keep the button until their membership expires.\n* Sidebar: Analytics now has a bar-chart icon and Referrals a person-with-plus icon, instead of a plain dot.\n* For developers: `hdh_settings_defaults` and `hdh_settings_fields` filters let other plugins add their own section to Settings → Host Dashboard."
 }
